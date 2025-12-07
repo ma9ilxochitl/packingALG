@@ -8,6 +8,12 @@ if(PACKINGSOLVER_BUILD_MAIN OR PACKINGSOLVER_BUILD_TEST)
     FetchContent_Declare(
             Boost
             URL https://github.com/boostorg/boost/releases/download/boost-1.84.0/boost-1.84.0.tar.xz
+            # If Boost source has already been downloaded/extracted by a prior
+            # step, prefer the local copy to avoid re-downloading/extracting
+            # on Windows where the bundled tar extraction can fail.
+            # The path points to the directory where the repository's build
+            # extracts FetchContent sources by default when populated.
+            SOURCE_DIR "${PROJECT_SOURCE_DIR}/build/_deps/boost-src/boost-1.84.0"
             EXCLUDE_FROM_ALL)
     FetchContent_MakeAvailable(Boost)
 endif()

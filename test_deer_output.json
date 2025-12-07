@@ -1,0 +1,179 @@
+{
+    "IntermediaryOutputs": [
+        {
+            "Solution": {
+                "BinArea": 5796000.0,
+                "BinCost": 5796000.0,
+                "DensityX": 0.12071688586767108,
+                "DensityY": 0.4110098772921869,
+                "FullWaste": 5096324.929510978,
+                "FullWastePercentage": 0.8792831141323288,
+                "ItemArea": 699675.0704890216,
+                "ItemProfit": 699675.0704890216,
+                "LeftoverValue": 4093668.476731953,
+                "NumberOfBins": 1,
+                "NumberOfItems": 26,
+                "XMax": 2800.0,
+                "XMin": -7.90478794062507e-15,
+                "YMax": 607.9755440243025,
+                "YMin": -2.149391774615512e-14
+            },
+            "Time": 0.7794071
+        },
+        {
+            "Solution": {
+                "BinArea": 5796000.0,
+                "BinCost": 5796000.0,
+                "DensityX": 0.1207168858676711,
+                "DensityY": 0.4463395028700879,
+                "FullWaste": 5096324.929510978,
+                "FullWastePercentage": 0.8792831141323288,
+                "ItemArea": 699675.0704890217,
+                "ItemProfit": 699675.0704890217,
+                "LeftoverValue": 4228415.087640876,
+                "NumberOfBins": 1,
+                "NumberOfItems": 26,
+                "XMax": 2800.0,
+                "XMin": 0.0,
+                "YMax": 559.8517544139729,
+                "YMin": -2.149391774615512e-14
+            },
+            "Time": 0.7965552
+        },
+        {
+            "Solution": {
+                "BinArea": 5796000.0,
+                "BinCost": 5796000.0,
+                "DensityX": 0.557223829308061,
+                "DensityY": 0.12071688586767113,
+                "FullWaste": 5096324.929510978,
+                "FullWastePercentage": 0.8792831141323288,
+                "ItemArea": 699675.0704890218,
+                "ItemProfit": 699675.0704890218,
+                "LeftoverValue": 4540355.439074005,
+                "NumberOfBins": 1,
+                "NumberOfItems": 26,
+                "XMax": 606.5915753265676,
+                "XMin": -5.3290705182007514e-15,
+                "YMax": 2070.0,
+                "YMin": 2.7711166684055995e-14
+            },
+            "Time": 0.8124328
+        },
+        {
+            "Solution": {
+                "BinArea": 5796000.0,
+                "BinCost": 5796000.0,
+                "DensityX": 0.5751977449751422,
+                "DensityY": 0.12071688586767113,
+                "FullWaste": 5096324.929510978,
+                "FullWastePercentage": 0.8792831141323288,
+                "ItemArea": 699675.0704890218,
+                "ItemProfit": 699675.0704890218,
+                "LeftoverValue": 4579592.118360514,
+                "NumberOfBins": 1,
+                "NumberOfItems": 26,
+                "XMax": 587.636657796853,
+                "XMin": -5.3290705182007514e-15,
+                "YMax": 2070.0,
+                "YMin": 0.0
+            },
+            "Time": 0.8259788
+        },
+        {
+            "Solution": {
+                "BinArea": 5796000.0,
+                "BinCost": 5796000.0,
+                "DensityX": 0.6043353969204969,
+                "DensityY": 0.12071688586767114,
+                "FullWaste": 5096324.929510978,
+                "FullWastePercentage": 0.8792831141323288,
+                "ItemArea": 699675.070489022,
+                "ItemProfit": 699675.070489022,
+                "LeftoverValue": 4638240.461084448,
+                "NumberOfBins": 1,
+                "NumberOfItems": 26,
+                "XMax": 559.3041250799771,
+                "XMin": -5.3290705182007514e-15,
+                "YMax": 2070.0,
+                "YMin": 2.7711166684055995e-14
+            },
+            "Time": 1.0233851
+        },
+        {
+            "Solution": {
+                "BinArea": 5796000.0,
+                "BinCost": 5796000.0,
+                "DensityX": 0.6065173202468062,
+                "DensityY": 0.12071688586767113,
+                "FullWaste": 5096324.929510978,
+                "FullWastePercentage": 0.8792831141323288,
+                "ItemArea": 699675.0704890218,
+                "ItemProfit": 699675.0704890218,
+                "LeftoverValue": 4642405.457630942,
+                "NumberOfBins": 1,
+                "NumberOfItems": 26,
+                "XMax": 557.2920494536513,
+                "XMin": -5.3290705182007514e-15,
+                "YMax": 2070.0,
+                "YMin": 0.0
+            },
+            "Time": 2.3517372
+        },
+        {
+            "Solution": {
+                "BinArea": 5796000.0,
+                "BinCost": 5796000.0,
+                "DensityX": 0.6086072037544151,
+                "DensityY": 0.12071688586767113,
+                "FullWaste": 5096324.929510978,
+                "FullWastePercentage": 0.8792831141323288,
+                "ItemArea": 699675.0704890218,
+                "ItemProfit": 699675.0704890218,
+                "LeftoverValue": 4646366.761726083,
+                "NumberOfBins": 1,
+                "NumberOfItems": 26,
+                "XMax": 555.3783759777377,
+                "XMin": -5.3290705182007514e-15,
+                "YMax": 2070.0,
+                "YMin": 5.5278004406674456e-14
+            },
+            "Time": 2.6422342
+        }
+    ],
+    "Output": {
+        "Solution": {
+            "BinArea": 5796000.0,
+            "BinCost": 5796000.0,
+            "DensityX": 0.6086072037544151,
+            "DensityY": 0.12071688586767113,
+            "FullWaste": 5096324.929510978,
+            "FullWastePercentage": 0.8792831141323288,
+            "ItemArea": 699675.0704890218,
+            "ItemProfit": 699675.0704890218,
+            "LeftoverValue": 4646366.761726083,
+            "NumberOfBins": 1,
+            "NumberOfItems": 26,
+            "XMax": 555.3783759777377,
+            "XMin": -5.3290705182007514e-15,
+            "YMax": 2070.0,
+            "YMin": 5.5278004406674456e-14
+        },
+        "Time": 5.0456448
+    },
+    "Parameters": {
+        "Logger": {
+            "FilePath": "",
+            "HasLogger": false,
+            "StardardError": false
+        },
+        "Messages": {
+            "FilePath": "",
+            "NumberOfStreams": 0,
+            "StandardOutput": true,
+            "VerbosityLevel": 1
+        },
+        "TimeLimit": 5.0,
+        "VerbosityLevel": 1
+    }
+}

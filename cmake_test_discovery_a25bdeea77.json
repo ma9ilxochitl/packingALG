@@ -1,0 +1,90 @@
+{
+  "tests": 11,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "Rectangle",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BinCopies",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\rectangle_test.cpp",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "name": "RectangleBranchingScheme",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "Insertion1",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\branching_scheme\\test.cpp",
+          "line": 9
+        },
+        {
+          "name": "Insertion2",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\branching_scheme\\test.cpp",
+          "line": 52
+        },
+        {
+          "name": "Defects1",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\branching_scheme\\defects_test.cpp",
+          "line": 9
+        },
+        {
+          "name": "Defects2",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\branching_scheme\\defects_test.cpp",
+          "line": 48
+        },
+        {
+          "name": "Defects3",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\branching_scheme\\defects_test.cpp",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "name": "Rectangle\/RectangleOptimizeTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "RectangleOptimize\/0",
+          "value_param": "\"data\\rectangle\\tests\\bin_packing_with_leftovers\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\rectangle_test.cpp",
+          "line": 42
+        },
+        {
+          "name": "RectangleOptimize\/1",
+          "value_param": "\"data\\rectangle\\tests\\variable_sized_bin_packing\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\rectangle_test.cpp",
+          "line": 42
+        }
+      ]
+    },
+    {
+      "name": "Rectangle\/RectangleBendersDecompositionTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "RectangleBendersDecomposition\/0",
+          "value_param": "\"data\\rectangle\\tests\\knapsack_benders_incompatible_pairs\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\benders_decomposition_test.cpp",
+          "line": 30
+        },
+        {
+          "name": "RectangleBendersDecomposition\/1",
+          "value_param": "\"data\\rectangle\\tests\\knapsack_benders_all_fit\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\benders_decomposition_test.cpp",
+          "line": 30
+        },
+        {
+          "name": "RectangleBendersDecomposition\/2",
+          "value_param": "\"data\\rectangle\\tests\\knapsack_benders_unpacked_high_profit\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\rectangle\\benders_decomposition_test.cpp",
+          "line": 30
+        }
+      ]
+    }
+  ]
+}

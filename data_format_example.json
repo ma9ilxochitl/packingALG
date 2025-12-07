@@ -1,0 +1,47 @@
+{
+  "objective": "bin-packing-with-leftovers",
+  "bin_types": [
+    {
+      "type": "rectangle",
+      "width": 2800.0,
+      "height": 2070.0
+    }
+  ],
+  "item_types": [
+    {
+      "type": "polygon",
+      "copies": 1,
+      "vertices": [
+        {"x": 0.0, "y": 0.0},
+        {"x": 100.0, "y": 0.0},
+        {"x": 120.0, "y": 50.0},
+        {"x": 100.0, "y": 100.0},
+        {"x": 50.0, "y": 120.0},
+        {"x": 0.0, "y": 100.0}
+      ],
+      "holes": [],
+      "allowed_rotations": [0, 90, 180, 270]
+    },
+    {
+      "type": "polygon",
+      "copies": 2,
+      "vertices": [
+        {"x": 0.0, "y": 0.0},
+        {"x": 80.0, "y": 0.0},
+        {"x": 80.0, "y": 60.0},
+        {"x": 40.0, "y": 80.0},
+        {"x": 0.0, "y": 60.0}
+      ],
+      "holes": [
+        [
+          {"x": 30.0, "y": 20.0},
+          {"x": 50.0, "y": 20.0},
+          {"x": 50.0, "y": 40.0},
+          {"x": 30.0, "y": 40.0}
+        ]
+      ]
+    }
+  ],
+  "item_item_minimum_spacing": 5.0,
+  "item_bin_minimum_spacing": 3.0
+}

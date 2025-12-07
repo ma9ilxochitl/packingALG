@@ -1,0 +1,48 @@
+{
+  "tests": 6,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "BoxTreeSearch\/BoxTreeSearchTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "BoxTreeSearch\/0",
+          "value_param": "\"data\\box\\tests\\knapsack_1_item\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\box\\tree_search_test.cpp",
+          "line": 26
+        },
+        {
+          "name": "BoxTreeSearch\/1",
+          "value_param": "\"data\\box\\tests\\knapsack_4_items\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\box\\tree_search_test.cpp",
+          "line": 26
+        },
+        {
+          "name": "BoxTreeSearch\/2",
+          "value_param": "\"data\\box\\tests\\knapsack_20_items\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\box\\tree_search_test.cpp",
+          "line": 26
+        },
+        {
+          "name": "BoxTreeSearch\/3",
+          "value_param": "\"data\\box\\tests\\open_dimension_x_4_different_items_xy\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\box\\tree_search_test.cpp",
+          "line": 26
+        },
+        {
+          "name": "BoxTreeSearch\/4",
+          "value_param": "\"data\\box\\tests\\open_dimension_x_4_different_items_xz\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\box\\tree_search_test.cpp",
+          "line": 26
+        },
+        {
+          "name": "BoxTreeSearch\/5",
+          "value_param": "\"data\\box\\tests\\open_dimension_x_4_different_items_yz\\items.csv\"",
+          "file": "D:\\git\\packingsolver\\test\\box\\tree_search_test.cpp",
+          "line": 26
+        }
+      ]
+    }
+  ]
+}

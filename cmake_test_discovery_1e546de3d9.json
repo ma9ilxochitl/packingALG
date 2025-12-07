@@ -1,0 +1,52 @@
+{
+  "tests": 8,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "OneDimensional",
+      "tests": 8,
+      "testsuite": [
+        {
+          "name": "BinCopies",
+          "file": "D:\\git\\packingsolver\\test\\onedimensional\\onedimensional_test.cpp",
+          "line": 10
+        },
+        {
+          "name": "Users_2023_08_01",
+          "file": "D:\\git\\packingsolver\\test\\onedimensional\\onedimensional_test.cpp",
+          "line": 23
+        },
+        {
+          "name": "Users_2024_04_06_t1",
+          "file": "D:\\git\\packingsolver\\test\\onedimensional\\onedimensional_test.cpp",
+          "line": 45
+        },
+        {
+          "name": "Users_2024_04_06_t2",
+          "file": "D:\\git\\packingsolver\\test\\onedimensional\\onedimensional_test.cpp",
+          "line": 67
+        },
+        {
+          "name": "Users_2024_04_06_t3",
+          "file": "D:\\git\\packingsolver\\test\\onedimensional\\onedimensional_test.cpp",
+          "line": 89
+        },
+        {
+          "name": "Users_2024_04_07",
+          "file": "D:\\git\\packingsolver\\test\\onedimensional\\onedimensional_test.cpp",
+          "line": 111
+        },
+        {
+          "name": "Users_2024_04_09",
+          "file": "D:\\git\\packingsolver\\test\\onedimensional\\onedimensional_test.cpp",
+          "line": 134
+        },
+        {
+          "name": "Users_2024_04_21",
+          "file": "D:\\git\\packingsolver\\test\\onedimensional\\onedimensional_test.cpp",
+          "line": 156
+        }
+      ]
+    }
+  ]
+}

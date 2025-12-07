@@ -1,0 +1,17 @@
+{
+  "tests": 1,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "BoxStacks",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BinCopies",
+          "file": "D:\\git\\packingsolver\\test\\boxstacks\\boxstacks_test.cpp",
+          "line": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "tests": 41,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "Irregular",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BinCopies",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "name": "Irregular\/AlgorithmTest",
+      "tests": 40,
+      "testsuite": [
+        {
+          "name": "Algorithm\/0",
+          "value_param": "\"data\\irregular\\tests\\rectangles_non_guillotine.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/1",
+          "value_param": "\"data\\irregular\\tests\\direction_y.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/2",
+          "value_param": "\"data\\irregular\\users\\2024-06-25.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/3",
+          "value_param": "\"data\\irregular\\tests\\non_rectangular_bin.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/4",
+          "value_param": "\"data\\irregular\\tests\\polygon_with_hole.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/5",
+          "value_param": "\"data\\irregular\\users\\2024-07-01.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/6",
+          "value_param": "\"data\\irregular\\tests\\rotations.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/7",
+          "value_param": "\"data\\irregular\\tests\\multiple_bins.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/8",
+          "value_param": "\"data\\irregular\\tests\\trapezoidal_insertions.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/9",
+          "value_param": "\"data\\irregular\\tests\\trapezoidal_insertions_2.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/10",
+          "value_param": "\"data\\irregular\\tests\\trapezoidal_insertions_3.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/11",
+          "value_param": "\"data\\irregular\\tests\\trapezoidal_insertions_4.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/12",
+          "value_param": "\"data\\irregular\\users\\2024-08-05.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/13",
+          "value_param": "\"data\\irregular\\users\\2024-08-08_sub_1.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/14",
+          "value_param": "\"data\\irregular\\users\\2024-08-08_sub_2.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/15",
+          "value_param": "\"data\\irregular\\users\\2024-08-08_sub_3.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/16",
+          "value_param": "\"data\\irregular\\users\\2024-08-08.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/17",
+          "value_param": "\"data\\irregular\\users\\2024-08-13.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/18",
+          "value_param": "\"data\\irregular\\tests\\mirror.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/19",
+          "value_param": "\"data\\irregular\\users\\2024-08-25_1.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/20",
+          "value_param": "\"data\\irregular\\users\\2024-08-25_2.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/21",
+          "value_param": "\"data\\irregular\\users\\2024-08-25_3.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/22",
+          "value_param": "\"data\\irregular\\users\\2024-08-25_4.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/23",
+          "value_param": "\"data\\irregular\\users\\2024-09-11.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/24",
+          "value_param": "\"data\\irregular\\users\\2024-09-21.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/25",
+          "value_param": "\"data\\irregular\\users\\2025-01-12.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/26",
+          "value_param": "\"data\\irregular\\users\\2025-05-04.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/27",
+          "value_param": "\"data\\irregular\\users\\2025-05-05_1.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/28",
+          "value_param": "\"data\\irregular\\users\\2025-05-05_2.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/29",
+          "value_param": "\"data\\irregular\\users\\2025-05-07.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/30",
+          "value_param": "\"data\\irregular\\users\\2025-05-08_1.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/31",
+          "value_param": "\"data\\irregular\\users\\2025-05-08_2.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/32",
+          "value_param": "\"data\\irregular\\users\\2025-05-08_3.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/33",
+          "value_param": "\"data\\irregular\\users\\2025-05-09.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/34",
+          "value_param": "\"data\\irregular\\users\\2025-05-12.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/35",
+          "value_param": "\"data\\irregular\\users\\2025-09-01.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/36",
+          "value_param": "\"data\\irregular\\users\\2025-09-02.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/37",
+          "value_param": "\"data\\irregular\\users\\2025-09-01_2.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/38",
+          "value_param": "\"data\\irregular\\users\\2025-09-01_3.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        },
+        {
+          "name": "Algorithm\/39",
+          "value_param": "\"data\\irregular\\users\\2025-09-01_4.json\"",
+          "file": "D:\\git\\packingsolver\\test\\irregular\\irregular_test.cpp",
+          "line": 56
+        }
+      ]
+    }
+  ]
+}

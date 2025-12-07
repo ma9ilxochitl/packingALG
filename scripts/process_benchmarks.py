@@ -8,6 +8,12 @@ import pandas as pd
 import pathlib
 
 
+# Utility function to normalize path separators
+def normalize_path(*parts):
+    """Join path components and normalize separators for cross-platform compatibility"""
+    return os.path.normpath(os.path.join(*parts))
+
+
 st.set_page_config(layout='wide')
 st.title("PackingSolver benchmarks analyzer")
 
@@ -190,14 +196,19 @@ elif benchmark == "rectangleguillotine_bin_packing_3nho":
 
             # Fill current row.
             for output_directory in output_directories:
-                json_output_path = os.path.join(
+                # Normalize path separators for Windows compatibility
+                normalized_path = row["Path"].replace("/", os.sep)
+                json_output_path = os.path.normpath(os.path.join(
                         benchmark_directory,
                         output_directory,
-                        row["Path"] + "_output.json")
-                json_output_file = open(json_output_path, "r")
-                json_data = json.load(json_output_file)
-                row[output_directory + " / Solution value"] = (
-                        json_data["Output"]["Solution"]["NumberOfBins"])
+                        normalized_path + "_output.json"))
+                try:
+                    json_output_file = open(json_output_path, "r")
+                    json_data = json.load(json_output_file)
+                    row[output_directory + " / Solution value"] = (
+                            json_data["Output"]["Solution"]["NumberOfBins"])
+                except FileNotFoundError:
+                    row[output_directory + " / Solution value"] = "N/A"
 
             # Get extra rows to update.
             instance_class = int(row["Path"].split('_')[1].split('.')[0])
@@ -212,10 +223,17 @@ elif benchmark == "rectangleguillotine_bin_packing_3nho":
 
             # Update result columns of extra rows.
             for result_column in result_columns:
-                number_of_bins = int(row[result_column])
-                row[result_column] = number_of_bins
-                for row_id in extra_rows_to_update:
-                    extra_rows[row_id][result_column] += number_of_bins
+                value = row[result_column]
+                if value != "N/A":
+                    try:
+                        number_of_bins = int(value)
+                        row[result_column] = number_of_bins
+                        for row_id in extra_rows_to_update:
+                            extra_rows[row_id][result_column] += number_of_bins
+                    except (ValueError, TypeError):
+                        row[result_column] = "N/A"
+                else:
+                    row[result_column] = "N/A"
 
             # Add current row.
             out_rows.append(row)
@@ -230,9 +248,11 @@ elif benchmark == "rectangleguillotine_bin_packing_3nho":
             return [('background-color: lightgreen'
                      if s[fieldname] == s[bksv_field]
                      else ('background-color: pink'
-                           if s[fieldname] > s[bksv_field]
+                           if (isinstance(s[fieldname], (int, float)) and 
+                               isinstance(s[bksv_field], (int, float)) and
+                               s[fieldname] > s[bksv_field])
                            else 'background-color: yellow'))
-                    if fieldname in result_columns
+                    if fieldname in result_columns and s[fieldname] != "N/A"
                     else ''
                     for fieldname in out_fieldnames]
         df = df.style.apply(highlight, axis = 1)
